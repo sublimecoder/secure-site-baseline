@@ -1,0 +1,13 @@
+{
+  "name": "secure-site-baseline",
+  "version": "1.0.0",
+  "description": "Security headers and email DNS records for a small-business site before handover: a CSP built from what the pages load, HSTS and the rest in the host's own config (Netlify, Vercel, Cloudflare Pages), exact SPF/DKIM/DMARC records with a rollout, anti-spoofing records for domains that send no mail, a CAN-SPAM checklist, and a verify script. Never changes DNS or deploys.",
+  "author": {
+    "name": "Jared Smith",
+    "url": "https://sublimecoding.com"
+  },
+  "homepage": "https://github.com/sublimecoder/secure-site-baseline",
+  "repository": "https://github.com/sublimecoder/secure-site-baseline",
+  "license": "MIT",
+  "keywords": ["security-headers", "csp", "hsts", "spf", "dmarc", "dkim", "can-spam", "netlify", "vercel", "cloudflare-pages", "claude-code"]
+}

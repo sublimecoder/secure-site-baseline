@@ -1,0 +1,17 @@
+{
+  "name": "secure-site-baseline",
+  "description": "Security headers and email DNS records for a small-business site, inside your coding agent.",
+  "owner": {
+    "name": "Jared Smith",
+    "url": "https://sublimecoding.com"
+  },
+  "plugins": [
+    {
+      "name": "secure-site-baseline",
+      "source": "./",
+      "description": "Security headers in your host's config, exact SPF/DKIM/DMARC records, anti-spoofing for parked domains, a CAN-SPAM checklist, and a verify script.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}
